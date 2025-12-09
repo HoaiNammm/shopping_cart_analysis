@@ -45,7 +45,7 @@ pm.execute_notebook(
         RULES_OUTPUT_PATH="data/processed/rules_apriori_filtered.csv",
 
         # Tham số Apriori
-        MIN_SUPPORT=0.01,
+        MIN_SUPPORT=0.03,
         MAX_LEN=3,
 
         # Generate rules
@@ -54,7 +54,7 @@ pm.execute_notebook(
 
         # Lọc luật
         FILTER_MIN_SUPPORT=0.01,
-        FILTER_MIN_CONF=0.3,
+        FILTER_MIN_CONF=0.4,
         FILTER_MIN_LIFT=1.2,
         FILTER_MAX_ANTECEDENTS=2,
         FILTER_MAX_CONSEQUENTS=1,
@@ -67,8 +67,11 @@ pm.execute_notebook(
         PLOT_TOP_CONF=False,
         PLOT_SCATTER=False,
         PLOT_NETWORK=False,
+        PLOT_PLOTLY_NETWORK=False,
+        PLOT_PLOTLY_SCATTER=False,  
     ),
     kernel_name="python3",
 )
+
 
 print("Đã chạy xong pipeline")
