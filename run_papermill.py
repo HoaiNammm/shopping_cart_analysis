@@ -44,20 +44,33 @@ pm.execute_notebook(
         BASKET_BOOL_PATH="data/processed/basket_bool.parquet",
         RULES_OUTPUT_PATH="data/processed/rules_apriori_filtered.csv",
 
-        # Tham số Apriori
-        MIN_SUPPORT=0.01,
-        MAX_LEN=3,
+        # # Tham số Apriori
+        # MIN_SUPPORT=0.01,
+        # MAX_LEN=3,
 
-        # Generate rules
+        # # Generate rules
+        # METRIC="lift",
+        # MIN_THRESHOLD=1.0,
+
+        # # Lọc luật
+        # FILTER_MIN_SUPPORT=0.01,
+        # FILTER_MIN_CONF=0.3,
+        # FILTER_MIN_LIFT=1.2,
+        # FILTER_MAX_ANTECEDENTS=2,
+        # FILTER_MAX_CONSEQUENTS=1,
+
+        MIN_SUPPORT=0.02,
+        MAX_LEN=4,
+
         METRIC="lift",
-        MIN_THRESHOLD=1.0,
+        MIN_THRESHOLD=1.2,
 
-        # Lọc luật
-        FILTER_MIN_SUPPORT=0.01,
-        FILTER_MIN_CONF=0.3,
-        FILTER_MIN_LIFT=1.2,
+        FILTER_MIN_SUPPORT=0.02,
+        FILTER_MIN_CONF=0.4,
+        FILTER_MIN_LIFT=1.5,
         FILTER_MAX_ANTECEDENTS=2,
         FILTER_MAX_CONSEQUENTS=1,
+
 
         # Số luật để vẽ
         TOP_N_RULES=20,
