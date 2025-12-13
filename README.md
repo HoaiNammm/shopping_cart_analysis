@@ -102,10 +102,22 @@ rules.head()
 
 ## 5. Trực quan hóa 
 
-![Hình 1: Tối ưu hóa lift và confidence: Biểu đồ thể hiện sự phân bố của 135 luật kết hợp. Trục X là trục sup (độ phổ biến), Trục y là trục confidence (độ tin cậy của gợi ý), và màu sắc/kích thước là độ lift (cường độ tương quan). Các điểm có màu sáng nhất (Lift cực cao, ~27.20 ) đại diện cho các luật Niche (Hiếm nhưng mạnh). Ngược lại, cụm ở góc trên bên phải là các luật hiển nhiên (phổ biến và đáng tin cậy) cần thiết cho các chiến lược kinh doanh.](image/bieudoscart.png)
+![Scatter plot Support – Confidence – Lift](image/bieudoscart.png)
+
+**Hình 1.** Tối ưu hóa lift và confidence: Biểu đồ thể hiện sự phân bố của 135 luật kết hợp.
+Trục X là support (độ phổ biến), trục Y là confidence (độ tin cậy của gợi ý), màu sắc/kích thước
+đại diện cho lift (cường độ tương quan). Các điểm có màu sáng nhất (Lift rất cao, ~27.20)
+đại diện cho các luật *niche* (hiếm nhưng mạnh), trong khi cụm ở góc trên bên phải là các luật
+phổ biến và đáng tin cậy, phù hợp cho chiến lược kinh doanh đại trà.
 
 
-![Hình 2: Sản phẩm Trung tâm (Hubs): Biểu đồ thể hiện mối liên kết giữa các sản phẩm quan trọng nhất. Kích thước của nút đại diện cho tần suất xuất hiện phổ biên của sản phẩm đó trong các luật mạnh, trong khi độ dày của mũi tên thể hiện cường độ tương quan lift. JUMBO BAG RED RETROSPOT là nút lớn nhất, chứng tỏ đây là Hub chiến lược cần được ưu tiên trưng bày để kích hoạt các giao dịch bổ sung trong mạng lưới.](image/bieudoNetworkgraph.png)
+![Network Graph sản phẩm](image/bieudoNetworkgraph.png)
+
+**Hình 2.** Sản phẩm trung tâm (Product Hubs): Biểu đồ mạng thể hiện mối liên kết giữa các sản phẩm
+quan trọng. Kích thước nút biểu diễn tần suất xuất hiện của sản phẩm trong các luật mạnh, trong khi
+độ dày mũi tên thể hiện cường độ tương quan (lift). *JUMBO BAG RED RETROSPOT* là nút lớn nhất,
+cho thấy đây là hub chiến lược cần được ưu tiên trưng bày để kích hoạt các giao dịch mua kèm.
+
 
 
 ## 6. Insight từ kết quả
