@@ -147,4 +147,4 @@ cho thấy đây là hub chiến lược cần được ưu tiên trưng bày đ
 - Repo:[/https://github.com/HoaiNammm/shopping_cart_analysis]
 
 ## 9. Slide trình bày
-- Link Slide: ....
+- Link Slide: [/https://www.canva.com/design/DAG7fFUgr3g/Ny5PjUjsospEZnZgxuMFkQ/edit?utm_content=DAG7fFUgr3g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton]
